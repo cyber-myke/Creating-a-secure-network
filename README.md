@@ -10,3 +10,4 @@ By successfully completing this project, you will have demonstrated the ability 
 
 <img width="600" height="542" alt="image" src="https://github.com/user-attachments/assets/127422bf-3a80-495c-bd3d-633b083d66b2" />
 
+[Download the completed project on PowerPoint](https://github.com/cyber-myke/Creating-a-secure-network/raw/refs/heads/main/Creating%20a%20Secure%20Network%20Project%201.pptx)
